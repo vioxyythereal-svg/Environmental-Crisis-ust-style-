@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Environmental Crisis | UST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+    <div class="logo-container">
+        <a href="https://myusteportal.ust.edu.ph" target="_blank" class="ust-logo-link">
+            <img src="university-of-santo-tomas-seeklogo.png" alt="UST Logo" class="ust-logo">
+            <span class="portal-tooltip">Click to go to UST Portal</span>
+        </a>
+    </div>
+    <ul>
+        <li><a href="#data">Data & Trends</a></li>
+        <li><a href="#gallery">AI-generated futuristic device</a></li>
+        <li><a href="#future">Infographic</a></li>
+        <li><a href="#team">Our Team</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-bg current"></div>
+    <div class="hero-bg next"></div>
+    <div class="hero-scroll-overlay"></div>
+    
+    <div class="hero-content">
+        <h1>Disaster Preparedness: </h1>
+        <p>Be Ready, Not Sorry</p>
+    </div>
+</header>
+
+<section id="data" class="reveal">
+    <h2>Data Interpretation & Recommendations</h2>
+    <div class="content-box">
+        <p><strong>[input here]</strong></p>
+        <ul>
+            <li><strong>Recommendation 1:</strong> [input here]</li>
+            <li><strong>Recommendation 2:</strong> [input here]</li>
+            <li><strong>Recommendation 3:</strong> [input here]</li>
+        </ul>
+    </div>
+</section>
+
+<section id="gallery" class="reveal alternate">
+    <h2>AI-generated futuristic device</h2>
+    <div class="gallery-container">
+        <div class="img-placeholder">
+            <p>About the AI-generated futuristic device</p>
+        </div>
+    </div>
+</section>
+
+<section id="future" class="reveal">
+    <h2>Infographic</h2>
+    <div class="innovation-grid">
+        <!-- Left Infographic -->
+        <div class="info-card">
+            <!-- Added onclick to trigger zoom -->
+            <img src="Media (1).jpg" alt="Environmental Infographic" class="main-infographic" onclick="openFullPic(this.src)">
+            <div class="description">
+                <p><strong>EARTHQUAKE PREPAREDNESS</strong></p>
+                <p>before during and after</p>
+            </div>
+        </div>
+        
+        <!-- Right Infographic -->
+        <div class="info-card">
+            <!-- Added onclick to trigger zoom -->
+            <img src="PETA1_11STEM10A_DRRR_G2.png" alt="Secondary Infographic" class="main-infographic" onclick="openFullPic(this.src)">
+            <div class="description">
+                <p><strong>PREPARED TODAY, READY FOR TOMORROW</strong></p>
+                <p>organizing essential kits and materials</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="team" class="reveal alternate">
+    <h2>The Conservation Team</h2>
+    <div class="team-list">
+        <p>Lead Web Developer: </p>
+        <p>Data Analyst: </p>
+        <p>Designer: </p>
+        <p>Researcher: </p>
+    </div>
+</section>
+
+<footer>
+    <p><strong>Sources & Citations:</strong> [input here]</p>
+</footer>
+
+<!-- Fullscreen Overlay for the zoom effect -->
+<div id="picOverlay" class="pic-overlay" onclick="closeFullPic()">
+    <img id="fullPic" src="" alt="Full View">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
